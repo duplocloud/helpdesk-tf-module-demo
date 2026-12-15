@@ -1,5 +1,5 @@
 env_name          = "prod"
-region            = "ap-south-1"
+region            = "us-east-1"
 instance_type     = "t3.small"
 db_instance_class = "db.t3.small"
 lambda_memory_mb  = 256

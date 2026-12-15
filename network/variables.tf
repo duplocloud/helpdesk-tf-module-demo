@@ -1,7 +1,7 @@
 variable "region" {
   description = "AWS region for this network."
   type        = string
-  default     = "ap-south-1"
+  default     = "us-east-1"
 }
 
 variable "env_name" {

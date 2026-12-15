@@ -1,5 +1,5 @@
 env_name          = "dev"
-region            = "ap-south-1"
+region            = "us-east-1"
 instance_type     = "t3.micro"
 db_instance_class = "db.t3.micro"
 lambda_memory_mb  = 128

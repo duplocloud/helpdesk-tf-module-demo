@@ -5,9 +5,9 @@ data "terraform_remote_state" "network" {
   backend   = "s3"
   workspace = terraform.workspace
   config = {
-    bucket = "tf-poc-state-805863115079-ap-south-1"
+    bucket = "tf-poc-state-805863115079-us-east-1"
     key    = "network/terraform.tfstate"
-    region = "ap-south-1"
+    region = "us-east-1"
   }
 }
 
