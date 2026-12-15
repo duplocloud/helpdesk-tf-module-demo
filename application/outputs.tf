@@ -3,7 +3,7 @@ output "alb_dns_name" {
 }
 
 output "s3_bucket_ids" {
-  value = [aws_s3_bucket.uploads.id, aws_s3_bucket.logs.id, aws_s3_bucket.archive.id, aws_s3_bucket.analytics.id]
+  value = [aws_s3_bucket.uploads.id, aws_s3_bucket.logs.id, aws_s3_bucket.archive.id]
 }
 
 output "rds_endpoint" {
